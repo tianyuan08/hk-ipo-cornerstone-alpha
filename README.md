@@ -1,6 +1,8 @@
 # Hong Kong IPO Cornerstone Investor Alpha Tracker
 
-**Business Question:** Do returning global long-term and strategic cornerstone investors deliver durable alpha around the 180-day lock-up window in Hong Kong IPOs?
+**Status: Ongoing Update (Dec 2026)** — This repository is actively being finalized. Data cleaning scripts, visualizations, and summary findings will be updated shortly.
+
+**Question:** Do returning global long-term and strategic cornerstone investors deliver durable alpha around the 180-day lock-up window in Hong Kong IPOs?
 
 ![Cornerstone Alpha Chart](outputs/cornerstone_alpha_chart.png)
 
