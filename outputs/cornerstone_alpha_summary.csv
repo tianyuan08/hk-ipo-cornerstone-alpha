@@ -1,0 +1,9 @@
+top_cornerstone_type,sample,n,median_alpha_180d,break_rate_180d
+Global_Long_Only_SWF,All Deals,3,0.2,0
+Local_PE_Other,All Deals,2,-0.18,1
+None,All Deals,1,-0.27,1
+Strategic_Corporate,All Deals,2,0.075,0
+Global_Long_Only_SWF,Excl. Mega IPOs,1,0.06000000000000001,0
+Local_PE_Other,Excl. Mega IPOs,2,-0.18,1
+None,Excl. Mega IPOs,1,-0.27,1
+Strategic_Corporate,Excl. Mega IPOs,2,0.075,0

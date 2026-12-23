@@ -1,0 +1,5 @@
+investor_type,definition,example_flag
+Global_Long_Only_SWF,"国际主权基金或长线公募/养老金，无业务绑定",1
+Strategic_Corporate,"同行业龙头或上下游产业资本，有战略协同",1
+Local_PE_Other,"一般财务投资、私募、关联方或本地兜底资金",0
+None,"无基石投资者",0

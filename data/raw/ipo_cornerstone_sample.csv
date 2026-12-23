@@ -1,0 +1,9 @@
+ticker,company_name,sector,listing_date,offer_price,proceeds_hkd_m,cornerstone_pct,top_cornerstone_type,day1_ret,day180_ret,hsi_day180_ret
+00001.HK,Sample Tech A,Tech,2024-05-15,50.0,12000,0.45,Global_Long_Only_SWF,0.12,0.28,0.08
+00002.HK,Sample Bio B,Healthcare,2024-06-20,30.0,2500,0.35,Strategic_Corporate,0.05,0.18,0.06
+00003.HK,Sample Consumer C,Consumer,2024-08-10,12.5,1800,0.20,Local_PE_Other,-0.08,-0.15,0.04
+00004.HK,Sample Mfg D,Industrial,2024-09-05,18.0,800,0.00,None,-0.12,-0.22,0.05
+00005.HK,Sample Cloud E,Tech,2025-01-12,42.0,15000,0.50,Global_Long_Only_SWF,0.18,0.32,0.10
+00006.HK,Sample Med F,Healthcare,2025-03-08,22.0,3200,0.40,Strategic_Corporate,0.03,0.12,0.09
+00007.HK,Sample Retail G,Consumer,2025-04-22,9.5,1100,0.25,Local_PE_Other,-0.05,-0.10,0.07
+00008.HK,Sample Fin H,Finance,2025-05-18,15.0,6000,0.30,Global_Long_Only_SWF,0.06,0.14,0.08
